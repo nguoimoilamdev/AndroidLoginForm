@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- CheckBox -->
+    <style name="chkAgreeTerms">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:text">@string/agree_to_all_our_terms_and_conditions</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:textSize">13sp</item>
+        <item name="buttonIconTint">@color/txtWhite</item>
+        <item name="buttonTint">#D50000</item>
+    </style>
+
+    <!-- Divider -->
+    <style name="view_divider">
+        <item name="android:layout_width">50dp</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_margin">15dp</item>
+        <item name="android:background">@drawable/view_divider</item>
+    </style>
+
+    <!-- Close Button -->
+    <style name="btnClose">
+        <item name="android:layout_width">30dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:layout_gravity">end</item>
+        <item name="android:layout_marginTop">30dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:src">@drawable/ic_close</item>
+    </style>
+
+    <!-- Titles -->
+    <style name="txtTitleCreateAccount">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:text">@string/create_account</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+
+    <style name="txtSubTitleRegistration">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:text">@string/please_fill_in_all_your_registration_information</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Logo -->
+    <style name="logo">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:src">@drawable/ic_launcher_foreground</item>
+    </style>
+
+    <!-- Container & Form -->
+    <style name="authContainer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">4</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <style name="authForm">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <!-- Input Fields -->
+    <style name="textInputLayout">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:textColorHint">@color/txtWhite</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxStrokeColor">@color/text_input_layout_border</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeWidthFocused">1.5dp</item>
+        <item name="cursorColor">#FFFFFF</item>
+        <item name="endIconTint">#9D9D9D</item>
+        <item name="hintTextColor">@color/txtWhite</item>
+    </style>
+
+    <style name="textInputEditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Auth Button -->
+    <style name="btnAuth">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">15dp</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Footer -->
+    <style name="txt_CopyRight">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">15dp</item>
+        <item name="android:textColor">@color/txtWhite</item>
+        <item name="android:text">@string/txt_CopyRight</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+</resources>
